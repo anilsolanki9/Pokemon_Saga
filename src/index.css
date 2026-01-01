@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: 'Pokemon-line';
+    src: url('./assets/pokeHollow.ttf');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pokemon-solid';
+    src: url('./assets/pokeSolid.ttf');
+    font-display: swap;
+}
+
+@theme {
+    --font-pokemon-line: 'Pokemon-line', system-ui, sans-serif;
+    --font-pokemon-solid: 'Pokemon-solid', system-ui, sans-serif;
+}
+
+@layer utilities {
+    .text-stroke {
+        -webkit-text-stroke-width: 2px;
+        -webkit-text-stroke-color: black;
+    }
+
+    .text-stroke-1 {
+        -webkit-text-stroke-width: 1px;
+    }
+
+    .text-stroke-2 {
+        -webkit-text-stroke-width: 2px;
+    }
+
+    .text-stroke-white {
+        -webkit-text-stroke-color: white;
+    }
+
+    .text-stroke-black {
+        -webkit-text-stroke-color: black;
+    }
+}
+
+body {
+    background-color: rgb(29, 29, 29);
+}
